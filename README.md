@@ -1,1 +1,1 @@
-# SeleniumPythonFramework_automationPractice
+# SeleniumPythonFramework_AutomationPractice
